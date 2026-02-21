@@ -1,8 +1,5 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "out",
-  "framework": "nextjs",
-  "env": [
-    "CI=true"
-  ]
+  "framework": "nextjs"
 }
