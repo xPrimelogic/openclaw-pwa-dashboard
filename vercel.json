@@ -1,4 +1,5 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "out"
+  "buildCommand": "npm run build && cp .next/routes-manifest.json out/ && cp .next/prerender-manifest.json out/ 2>/dev/null || true",
+  "outputDirectory": "out",
+  "framework": "nextjs"
 }
